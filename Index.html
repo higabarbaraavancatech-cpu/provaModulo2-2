@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão Financeira</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Gestão Financeira</h1>
+
+        <!-- Dashboard Resumo de Gastos -->
+        <section class="summary-container">
+            <div class="card">
+                <h3>Entradas</h3>
+                <p id="total-entradas">R$ 0,00</p>
+            </div>
+            <div class="card">
+                <h3>Saídas</h3>
+                <p id="total-saidas">R$ 0,00</p>
+            </div>
+            <div class="card">
+                <h3>Saldo Final</h3>
+                <p id="saldo-final">R$ 0,00</p>
+            </div>
+        </section>
+
+        <!-- Formulário para Nova Transação -->
+        <form id="transaction-form">
+            <input type="text" id="desc" placeholder="Descrição (ex: Salário, Aluguel)" required />
+            <input type="number" id="amount" step="0.01" placeholder="Valor (ex: 1500.00)" required />
+            <select id="type" required>
+                <option value="receita">Receita (+)</option>
+                <option value="despesa">Despesa (-)</option>
+            </select>
+            <button type="submit">Salvar Transação</button>
+        </form>
+
+        <!-- Lista de Transações em Tempo Real -->
+        <section>
+            <h2>Histórico</h2>
+            <ul id="transactions-list"></ul>
+        </section>
+    </main>
+
+    <!-- Script principal configurado como Módulo ES6 -->
+    <script type="module" src="./js/main.js"></script>
+</body>
+
+</html>
